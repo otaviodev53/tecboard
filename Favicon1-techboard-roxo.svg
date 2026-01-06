@@ -1,0 +1,12 @@
+<svg width="41" height="55" viewBox="0 0 41 55" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="40.2462" height="54.6108" rx="8" fill="#0E1014"/>
+<rect x="0.683046" y="9.30542" width="10.0418" height="10.08" rx="1" fill="#9747FF"/>
+<rect x="15.1758" y="9.30542" width="10.0418" height="10.08" rx="1" fill="#9747FF"/>
+<rect width="10.0418" height="10.08" rx="1" transform="matrix(1 0 0 -1 12.3067 45.3054)" fill="#9747FF"/>
+<rect width="10.0418" height="10.08" rx="1" transform="matrix(1 0 0 -1 26.7994 45.3054)" fill="#9747FF"/>
+<line y1="-0.5" x2="27.0366" y2="-0.5" transform="matrix(0.424476 0.905439 -0.904195 0.427121 5.134 15.0654)" stroke="#9747FF"/>
+<line y1="-0.5" x2="27.0366" y2="-0.5" transform="matrix(0.424476 0.905439 -0.904195 0.427121 19.6266 15.0654)" stroke="#9747FF"/>
+<rect x="6.18227" y="22.2654" width="10.0418" height="10.08" rx="1" fill="#9747FF"/>
+<rect x="20.6749" y="22.2654" width="10.0418" height="10.08" rx="1" fill="#9747FF"/>
+<rect x="29.5213" y="9.30542" width="10.0418" height="10.08" rx="1" fill="#9747FF"/>
+</svg>
